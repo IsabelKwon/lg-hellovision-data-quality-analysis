@@ -3,6 +3,7 @@ LGHelloVision Data/
 
 # Cleaned data output (large parquet files, exceed GitHub's 100MB limit)
 df_clean_part*.parquet
+df_unified_part*.parquet
 
 # Portfolio summary / internal notes (not for public repo)
 portfolio_summary.md
@@ -19,6 +20,9 @@ SQL_TECHNIQUES.md
 Thumbs.db
 
 eda_cleaning_rules.png
+eda_cleaning_rules_no_test.png
 churn_factors_summary.png
 churn_insight_slide.png
+label_validation_table.png
 06_split.ipynb
+04_row_level_reference.ipynb
